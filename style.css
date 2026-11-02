@@ -1,0 +1,105 @@
+/* Баарын тазалоо жана шрифт орнотуу */
+/* 1. Жалпы орнотуулар (Баарын тегиздөө) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif; /* Шрифтти эң жөнөкөйгө өзгөрттүк */
+  }
+
+body {
+    background-color: #f0f2f5; /* Жөнөкөй ачык боз фон */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+/* 2. Негизги ак кутуча (Контейнер) */
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    max-width: 900px;
+    background: #ffffff;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Жөнөкөй көлөкө */
+    
+}
+
+/* 3. Сол тарап (Сүрөт жана иконкалар) */
+.infi-img {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.portifolio {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 8px;
+}
+
+.info-img-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.info-img-icons img {
+    width: 30px;
+    height: 30px;
+}
+
+/* 4. Оң тарап (Тексттер) */
+.info-discription {
+    width: 55%;
+}
+
+.info-discription h3 {
+    font-size: 24px;
+    color: #333333;
+    margin-bottom: 15px;
+     
+}
+
+.info-discription p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    
+}
+
+/* 5. Баскычтар (Buttons) */
+.info-description-btns {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    
+}
+
+.info-description-btns button {
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: none;
+}
+.info-description-btns button:hover{
+    basckground-color:rgb(189, 18, 177);
+    color: rgb(190, 18, 153);
+}
+
+Биринчи баскыч (Кызгылт көк)
+#project {
+    background-color: #6c5ce7;
+    color: white;
+    border: none;
+    transform: scale(0.6);
+}
+
+
+
